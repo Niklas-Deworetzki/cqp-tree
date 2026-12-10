@@ -64,3 +64,20 @@ Using the `--output` flag you can specify a file to which it should be written t
 Feel free to add to this project.
 Read [CONTRIBUTING.md](https://github.com/Niklas-Deworetzki/cqp-tree/blob/main/CONTRIBUTING.md) to get started.
 
+## Citing
+If you use CQP/Tree in your research, you are welcome to cite [this paper](https://doi.org/10.63317/2vfu2ssa33us):
+
+```bibtex
+@inproceedings{deworetzki-etal-2026-syntactic,
+    title = {Syntactic Sugar for Syntactic Queries: Sequential Representations for Dependency Queries},
+    author = {Deworetzki, Niklas and Masciolini, Arianna},
+    booktitle = {Proceedings of the Fifteenth Language Resources and Evaluation Conference ({LREC} 2026)},
+    month = {May},
+    year = {2026},
+    pages = {11669--11678},
+    address = {Palma, Mallorca, Spain},
+    publisher = {European Language Resources Association (ELRA)},
+    editor = {Piperidis, Stelios and Bel, Núria and van den Heuvel, Henk and Ide, Nancy and Krek, Simon and Toral, Antonio},
+    doi = {10.63317/2vfu2ssa33us},
+}
+```
