@@ -20,7 +20,7 @@ If you want to run the current development version, you can clone this repositor
 ```shell
 git clone https://github.com/Niklas-Deworetzki/cqp-tree.git
 cd cqp-tree
-pip install .
+pip install ".[web]" # "or just pip install ." is you only want to use cqp-tree as a library
 ```
 
 ## Get Started in the Browser
