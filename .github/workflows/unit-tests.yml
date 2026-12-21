@@ -1,4 +1,4 @@
-name: CI
+name: Linter and Unit Tests
 
 on:
   push:

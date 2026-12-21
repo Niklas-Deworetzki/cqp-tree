@@ -2,11 +2,22 @@
 
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
+## [1.1.0] - 2026-12-21
 
 ### Added
 
 - Reverse-proxy support for web-server
+- New (no)SketchEngine backend using [`within` and  `containing`](https://www.sketchengine.eu/documentation/cql-within-containing/) operators for faster translated queries.
+- New CWB backend merging common prefixes of query alternatives for smaller query sizes and minor execution speed improvements of translated queries.
+- Function in the Python package that does the entire translation as a single call.
+
+### Changed
+
+- Dependency management of the Python package, making it so that you can install the CLI without pulling web dependencies.
+
+### Fixed
+
+- Absolute paths in some of the HTML causing problems for some loaded resources.
 
 ## [1.0.0] - 2026-07-27
 
